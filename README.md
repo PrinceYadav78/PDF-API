@@ -37,3 +37,7 @@ All three are optional and dont come with the python install command. You can ru
 
 Pdf to images gives you a zip containing the rendered pages.\
 Raster compression can make the size smaller but you might lose selectable text and links so use lossless compression if that matters, also the default upload limit is 50 mb and theres a 200 page limit.
+
+## Demo Run
+https://github.com/user-attachments/assets/3600bc7c-32aa-4fd8-a271-2dff0eb01f5f
+
